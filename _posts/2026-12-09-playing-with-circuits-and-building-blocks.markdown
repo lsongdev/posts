@@ -42,7 +42,7 @@ comments: true
 
 <img src="https://blog.lsong.org/img/pyblocks/electric-boy-microbit-base.jpg?v=f568277" alt="电学小子的 micro:bit 编程底座，左边接的是蓝色导线，右边接的是红色 LED 灯" style="display: block; width: 100%; max-width: 100%; height: auto; margin-left: auto; margin-right: auto;" />
 
-*电学小子的编程底座。截图裁去课件边框。图源：[电学小子官方教程「micro:bit 扩展学习」](https://www.bilibili.com/video/BV1sRe2eHEhP/?p=36&t=163)。*
+*电学小子的编程底座，参考：[电学小子官方教程「micro:bit 扩展学习」](https://www.bilibili.com/video/BV1sRe2eHEhP/?p=36&t=163)。*
 
 <!-- 草稿配图：商品图和官方视频截图，公开发布前确认使用授权，或替换为自己的实拍。 -->
 
@@ -96,7 +96,7 @@ WeDo 之后又买了 [SPIKE Prime](https://education.lego.com/en-us/products/leg
 
 <img src="https://blog.lsong.org/img/pyblocks/spike-rover-video.jpg?v=f568277" alt="孩子用 LEGO SPIKE 搭的避障小车，旁边是地上贴的红色胶带" style="display: block; width: 100%; max-width: 100%; height: auto; margin-left: auto; margin-right: auto;" />
 
-*他发的[《乐高避障小车》视频](https://www.youtube.com/watch?v=-s8uPLj9ZUE)封面，裁掉了两侧的背景。*
+*他发的[《乐高避障小车》视频](https://www.youtube.com/watch?v=-s8uPLj9ZUE)封面。*
 
 <!-- 草稿配图：乐高产品图、教师指南和第三方界面截图，发布前确认使用授权。 -->
 
@@ -105,6 +105,11 @@ WeDo 之后又买了 [SPIKE Prime](https://education.lego.com/en-us/products/leg
 再后来我看有些小朋友在上编程课，就顺手看了看他们用的平台。有的平台能从同一个页面进去，打开 Scratch 或 mPython 之类的编辑器。不过点进去以后，界面和操作还是各有一套，能连的板子也不一样。我找了一圈，没找到一个能把我家手边这些板子都接进来、用起来又比较一致的工具。
 
 我们家小朋友就是这样，一会儿玩这块板，一会儿玩那块板，每换一块，我就要跟着切一次软件。后来我想，板子可以换，写积木的地方能不能不换？PyBlocks 就是从这儿来的。
+
+
+<img src="https://blog.lsong.org/img/pyblocks/pyblocks-spike-red-tape.jpg?v=f568277" alt="PyBlocks 加载 SPIKE 红线避让示例，左边是积木，右边是生成的 Python" style="display: block; width: 100%; max-width: 100%; height: auto; margin-left: auto; margin-right: auto;" />
+
+*PyBlocks 里加载的 [SPIKE 红线避让示例](https://github.com/lsongdev/pyblocks/blob/main/examples/spike-red-tape-avoidance.pyblocks.json)。颜色传感器识别红线后，小车停下、后退、转弯，右下角是积木生成的 Python。*
 
 我最想做成的，是让我们已经在玩的几样东西都能进同一个编辑器。桌上可以是 micro:bit V1 或 V2、Matrix:bit，也可以是乐高 SPIKE Prime 的主控。除此之外，PyBlocks 还支持原版 Raspberry Pi Pico、一些常见的 ESP32 板子（比如小喵），以及 M5Stack Core/Basic 和初代 M5Stick-C 的特定型号。后两类要看具体板型和固件，不能光看芯片名字就当成通用。
 
@@ -115,10 +120,6 @@ ESP32 我很早就开始用了。板子小，能联网，想接个屏幕或者�
 同一个界面也不代表同一套积木哪块板都能跑。micro:bit 上有点阵、按钮之类的积木；Matrix:bit 能用屏幕，也可以在支持联网的固件上用 Wi-Fi、HTTP 或 MQTT；SPIKE Prime 那边则可以用电机、颜色传感器和距离传感器。它用的是乐高 SPIKE App 3 的 Python 接口，第一次上传得选一个程序槽位，免得盖掉旧程序。常用的引脚、传感器、显示和控制逻辑也都有积木，具体能用哪些，要看接的设备。
 
 积木生成的 Python 就在旁边，可以直接看，也能编辑或导出。刚开始会拖积木就够了；玩到想知道一句指令到底做了什么，或者准备自己写几行 Python，不用再换一个地方。项目存在本机浏览器里，也可以导出文件留个备份。刚想试的人，用桌面 Chrome 或 Edge 打开编辑器就能先拖几块；真正跑起来时再接板子。
-
-<img src="https://blog.lsong.org/img/pyblocks/pyblocks-spike-red-tape.jpg?v=f568277" alt="PyBlocks 加载 SPIKE 红线避让示例，左边是积木，右边是生成的 Python" style="display: block; width: 100%; max-width: 100%; height: auto; margin-left: auto; margin-right: auto;" />
-
-*PyBlocks 里加载的 [SPIKE 红线避让示例](https://github.com/lsongdev/pyblocks/blob/main/examples/spike-red-tape-avoidance.pyblocks.json)。颜色传感器识别红线后，小车停下、后退、转弯，右下角是积木生成的 Python。*
 
 现在回头看，我们也没按什么路线学。一开始就是想把灯点亮，后来想让程序控制它，再后来让小车看见红线就掉头。小车要怎么知道自己到了边上？看到红线，是先停一下，还是马上转弯？真跑起来和想的不一样，又该从哪一步查起？我觉得这些问题，就是孩子练习编程思维的地方。
 
