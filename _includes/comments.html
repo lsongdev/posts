@@ -1,9 +1,8 @@
 {% if page.comments %}
 <h2 id="comments" class="text-left">Comments</h2>
-<script async src="https://utteranc.es/client.js"
-  repo="lsongdev/posts"
-  issue-term="title"
-  theme="github-light"
-  crossorigin="anonymous"
-  ></script>
+<script type="module">
+  import { defineGitHubComments } from 'https://lsong.org/scripts/elements/github-comments.js';
+  defineGitHubComments();
+</script>
+<github-comments repo="lsongdev/posts" issue-term="{{ page.title | escape }}"></github-comments>
 {% endif %}
