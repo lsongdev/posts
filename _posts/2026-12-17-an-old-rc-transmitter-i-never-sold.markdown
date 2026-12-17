@@ -12,7 +12,7 @@ comments: true
 
 *闲鱼发来的下架通知（节选）。*
 
-倒是因为这件事，我又翻了翻以前发的朋友圈，也找回了一个很多年前看过的视频。
+看到这条通知，我一下想起了自己第一次玩航模的时候。我去翻了翻朋友圈，最早那条是 2016 年 4 月 13 日，记的是我自己装的第一架四轴首飞。一转眼，已经十年了。至于我为什么会想自己装一架，还得从一个 YouTube 视频说起。
 
 ## 看完那个视频，我也想装一架
 
@@ -24,7 +24,7 @@ comments: true
 
 PID、GPS、无线图传，也都是碰到一个问题查一个。一开始就给我一本讲控制和微积分的书，我大概翻不了几页。可自己焊起来的东西就在眼前，怎么都飞不稳，我就真想知道为什么。
 
-翻朋友圈才发现，首飞是 2016 年 4 月 13 日。那天我还兴冲冲地用英文发了一句「My quadcopter first flight」。过了几天，我自己又在下面补了一条：「一入航模深似海，烧钱太快了……」
+首飞那天，我还兴冲冲地用英文发了一句「My quadcopter first flight」。过了几天，我自己又在下面补了一条：「一入航模深似海，烧钱太快了……」
 
 <img src="../img/flight/qav250-bench.webp" alt="切割垫上的黑色四轴机架，机架里能看见接线" width="1280" height="1280" loading="lazy" decoding="async" style="display: block; width: 100%; max-width: 100%; height: auto; margin-left: auto; margin-right: auto;" />
 
