@@ -8,15 +8,17 @@ comments: true
 
 大概半年前，我在闲鱼上挂了一只旧遥控器。以前玩航模剩下的，放着也用不上。挂了挺久，今天才收到下架通知。通知写的是「涉及北京地区无人机违禁风险」，还提醒我不要在北京地区发布飞行器类商品。我看着那条通知，觉得有点荒诞：我挂的就是一只遥控器。
 
-<img src="../img/flight/xianyu-removal-notice.webp" alt="闲鱼下架通知，称旧航模遥控器的商品信息涉及北京地区无人机违禁风险" width="1096" height="980" loading="lazy" decoding="async" style="display: block; width: 100%; max-width: 480px; height: auto; margin-left: auto; margin-right: auto;" />
-
-*闲鱼发来的下架通知（节选）。*
+<figure style="max-width: 480px; margin: 1.5em auto; text-align: center;">
+  <img src="../img/flight/xianyu-removal-notice.webp" alt="闲鱼下架通知，称旧航模遥控器的商品信息涉及北京地区无人机违禁风险" width="1096" height="980" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" />
+  <figcaption style="margin-top: .5em;"><em>闲鱼发来的下架通知（节选）。</em></figcaption>
+</figure>
 
 看到这条通知，我一下想起了自己第一次玩航模的时候。我去翻了翻朋友圈，最早那条是 2016 年 4 月 13 日，记的是我自己装的第一架四轴首飞。一转眼，已经十年了。
 
-<img src="../img/flight/first-flight-moments.webp" alt="2016 年 4 月的首飞朋友圈，附有自己装的红黑四轴和遥控器照片" width="1178" height="956" loading="lazy" decoding="async" style="display: block; width: 100%; max-width: 600px; height: auto; margin-left: auto; margin-right: auto;" />
-
-*2016 年 4 月 13 日，我在朋友圈记下第一次试飞。*
+<figure style="max-width: 600px; margin: 1.5em auto; text-align: center;">
+  <img src="../img/flight/first-flight-moments.webp" alt="2016 年 4 月的首飞朋友圈，附有自己装的红黑四轴和遥控器照片" width="1178" height="956" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" />
+  <figcaption style="margin-top: .5em;"><em>2016 年 4 月 13 日，我在朋友圈记下第一次试飞。</em></figcaption>
+</figure>
 
 至于我为什么会想自己装一架，还得从一个 YouTube 视频说起。
 
@@ -42,19 +44,22 @@ PID、GPS、无线图传，也都是碰到一个问题查一个。一开始就�
 
 我还翻到一条 5 月的朋友圈，当时写的是「飞行器已经和我 say goodbye 了」，照片里就是下面这架。末尾还补了一句：「现在只剩下遥控器了。」
 
-<img src="../img/flight/quad-with-camera.webp" alt="手里托着一架红黑相间的四轴，机身前面装了运动相机" width="960" height="1280" loading="lazy" decoding="async" style="display: block; width: 100%; max-width: 100%; height: auto; margin-left: auto; margin-right: auto;" />
-
-*2016 年 5 月那条朋友圈里，飞走之前拍下来的四轴。*
+<figure style="max-width: 100%; margin: 1.5em auto; text-align: center;">
+  <img src="../img/flight/quad-with-camera.webp" alt="手里托着一架红黑相间的四轴，机身前面装了运动相机" width="960" height="1280" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" />
+  <figcaption style="margin-top: .5em;"><em>2016 年 5 月那条朋友圈里，飞走之前拍下来的四轴。</em></figcaption>
+</figure>
 
 飞走一架也没让我停下来。到 8 月，我又装了一架小一点的 QAV250。
 
-<img src="../img/flight/qav250-bench.webp" alt="切割垫上的黑色四轴机架，机架里能看见接线" width="1280" height="1280" loading="lazy" decoding="async" style="display: block; width: 100%; max-width: 100%; height: auto; margin-left: auto; margin-right: auto;" />
+<figure style="max-width: 100%; margin: 1.5em auto; text-align: center;">
+  <img src="../img/flight/qav250-bench.webp" alt="切割垫上的黑色四轴机架，机架里能看见接线" width="1280" height="1280" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" />
+  <figcaption style="margin-top: .5em;"><em>后来装的 QAV250，小了不少。</em></figcaption>
+</figure>
 
-*后来装的 QAV250，小了不少。*
-
-<img src="../img/flight/qav250-moments.webp" alt="2016 年 8 月的朋友圈记录，配了四张 QAV250 的组装照片" width="1179" height="870" loading="lazy" decoding="async" style="display: block; width: 100%; max-width: 100%; height: auto; margin-left: auto; margin-right: auto;" />
-
-*2016 年 8 月，我又在朋友圈记了一次装机。*
+<figure style="max-width: 100%; margin: 1.5em auto; text-align: center;">
+  <img src="../img/flight/qav250-moments.webp" alt="2016 年 8 月的朋友圈记录，配了四张 QAV250 的组装照片" width="1179" height="870" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" />
+  <figcaption style="margin-top: .5em;"><em>2016 年 8 月，我又在朋友圈记了一次装机。</em></figcaption>
+</figure>
 
 ## 飞起来以后，怎么下来？
 
@@ -62,9 +67,10 @@ PID、GPS、无线图传，也都是碰到一个问题查一个。一开始就�
 
 倒不是失控。我玩惯了四轴，想下来，底下有块空地就行。固定翼还得往前飞，要留出一段距离才能滑下来。道理我知道，可真轮到自己站在地上，听着它在头顶轰鸣，心还是提到了嗓子眼。现在说起来，我都还记得那种心跳。
 
-<img src="../img/flight/cessna-182-moments.webp" alt="2016 年 9 月的朋友圈记录，三张照片展示白红配色的塞斯纳 182 航模" width="1179" height="535" loading="lazy" decoding="async" style="display: block; width: 100%; max-width: 100%; height: auto; margin-left: auto; margin-right: auto;" />
-
-*2016 年 9 月朋友圈里的塞斯纳 182 航模。*
+<figure style="max-width: 100%; margin: 1.5em auto; text-align: center;">
+  <img src="../img/flight/cessna-182-moments.webp" alt="2016 年 9 月的朋友圈记录，三张照片展示白红配色的塞斯纳 182 航模" width="1179" height="535" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" />
+  <figcaption style="margin-top: .5em;"><em>2016 年 9 月朋友圈里的塞斯纳 182 航模。</em></figcaption>
+</figure>
 
 再后来我也自己做过几台 3D 打印机，还是觉得好玩，就是没有当年那么兴奋了。可能是现在接触一个新东西，还没动手，心里多少已经有个谱。那时候连四轴为什么能停在半空我都想不明白。看见人家顶着一杯水飞，我就忍不住去买了一堆零件回来。
 
