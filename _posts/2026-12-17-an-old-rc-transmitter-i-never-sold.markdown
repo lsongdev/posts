@@ -24,15 +24,7 @@ comments: true
 
 PID、GPS、无线图传，也都是碰到一个问题查一个。一开始就给我一本讲控制和微积分的书，我大概翻不了几页。可自己焊起来的东西就在眼前，怎么都飞不稳，我就真想知道为什么。 后来我在 Notes 里写过一篇[《四轴飞行器原理》](https://lsong.org/notes/quadcopter.html)，想看技术细节的话可以翻那篇。
 
-首飞那天，我还兴冲冲地用英文发了一句「My quadcopter first flight」。过了几天，我自己又在下面补了一条：「一入航模深似海，烧钱太快了……」
-
-<img src="../img/flight/qav250-bench.webp" alt="切割垫上的黑色四轴机架，机架里能看见接线" width="1280" height="1280" loading="lazy" decoding="async" style="display: block; width: 100%; max-width: 100%; height: auto; margin-left: auto; margin-right: auto;" />
-
-*后来装的 QAV250，小了不少。*
-
-<img src="../img/flight/qav250-moments.webp" alt="2016 年 8 月的朋友圈记录，配了四张 QAV250 的组装照片" width="1179" height="870" loading="lazy" decoding="async" style="display: block; width: 100%; max-width: 100%; height: auto; margin-left: auto; margin-right: auto;" />
-
-*2016 年 8 月，我又在朋友圈记了一次装机。*
+首飞那天我发了条朋友圈。过了几天，又在下面补了一句：「一入航模深似海，烧钱太快了……」
 
 ## 调好了，还得下楼
 
@@ -49,6 +41,16 @@ PID、GPS、无线图传，也都是碰到一个问题查一个。一开始就�
 <img src="../img/flight/quad-with-camera.webp" alt="手里托着一架红黑相间的四轴，机身前面装了运动相机" width="960" height="1280" loading="lazy" decoding="async" style="display: block; width: 100%; max-width: 100%; height: auto; margin-left: auto; margin-right: auto;" />
 
 *2016 年 5 月那条朋友圈里，飞走之前拍下来的四轴。*
+
+飞走一架也没让我停下来。到 8 月，我又装了一架小一点的 QAV250。
+
+<img src="../img/flight/qav250-bench.webp" alt="切割垫上的黑色四轴机架，机架里能看见接线" width="1280" height="1280" loading="lazy" decoding="async" style="display: block; width: 100%; max-width: 100%; height: auto; margin-left: auto; margin-right: auto;" />
+
+*后来装的 QAV250，小了不少。*
+
+<img src="../img/flight/qav250-moments.webp" alt="2016 年 8 月的朋友圈记录，配了四张 QAV250 的组装照片" width="1179" height="870" loading="lazy" decoding="async" style="display: block; width: 100%; max-width: 100%; height: auto; margin-left: auto; margin-right: auto;" />
+
+*2016 年 8 月，我又在朋友圈记了一次装机。*
 
 ## 飞起来以后，怎么下来？
 
