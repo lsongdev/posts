@@ -28,6 +28,8 @@ comments: true
 
 这么多年我一直记成是斯坦福的。这次找回来才发现，是苏黎世联邦理工的 Raffaello D’Andrea 在 [TED 上的演讲](https://www.youtube.com/watch?v=w2itwFJCgFQ)。
 
+<iframe src="https://embed.ted.com/talks/raffaello_d_andrea_the_astounding_athletic_power_of_quadcopters" title="Raffaello D’Andrea：四轴飞行器的惊人本领" width="640" height="360" style="display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0;" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+
 看完我就想自己弄一架。那时候我没找到什么合适的成品，就上网买了机架、飞控板、电机和电调，回来从骨架开始拼，自己焊线。连四个电机为什么不是朝同一个方向转，我都是那时候才弄明白的。后来陆续装了好几架，大的小的都有，还玩上了固定翼。
 
 PID、GPS、无线图传，也都是碰到一个问题查一个。一开始就给我一本讲控制和微积分的书，我大概翻不了几页。可自己焊起来的东西就在眼前，怎么都飞不稳，我就真想知道为什么。 后来我在 Notes 里写过一篇[《四轴飞行器原理》](https://lsong.org/notes/quadcopter.html)，想看技术细节的话可以翻那篇。
