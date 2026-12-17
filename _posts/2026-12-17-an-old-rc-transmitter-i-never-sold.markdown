@@ -6,7 +6,7 @@ comments: true
 
 # 一只没卖掉的遥控器
 
-最近我想在闲鱼上卖一只旧遥控器。以前玩航模剩下的，放着也用不上。结果挂上去就被下架了。通知写的是「涉及北京地区无人机违禁风险」，还提醒我不要在北京地区发布飞行器类商品。我看着那条通知，觉得有点荒诞：我挂的就是一只遥控器。
+大概半年前，我在闲鱼上挂了一只旧遥控器。以前玩航模剩下的，放着也用不上。挂了挺久，最近才收到一条下架通知。通知写的是「涉及北京地区无人机违禁风险」，还提醒我不要在北京地区发布飞行器类商品。我看着那条通知，觉得有点荒诞：我挂的就是一只遥控器。
 
 <img src="../img/flight/xianyu-removal-notice.webp" alt="闲鱼下架通知，称旧航模遥控器的商品信息涉及北京地区无人机违禁风险" width="1096" height="980" loading="lazy" decoding="async" style="display: block; width: 100%; max-width: 480px; height: auto; margin-left: auto; margin-right: auto;" />
 
