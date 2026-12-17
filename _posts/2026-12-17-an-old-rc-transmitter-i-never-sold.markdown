@@ -26,6 +26,10 @@ PID、GPS、无线图传，也都是碰到一个问题查一个。一开始就�
 
 首飞那天我发了条朋友圈。过了几天，又在下面补了一句：「一入航模深似海，烧钱太快了……」
 
+<img src="../img/flight/first-flight-moments.webp" alt="2016 年 4 月的首飞朋友圈，附有自己装的红黑四轴和遥控器照片" width="1178" height="956" loading="lazy" decoding="async" style="display: block; width: 100%; max-width: 600px; height: auto; margin-left: auto; margin-right: auto;" />
+
+*2016 年 4 月 13 日，我在朋友圈记下第一次试飞。*
+
 ## 调好了，还得下楼
 
 这东西跟写程序不一样。我在电脑前调完，不能坐在那儿就知道到底行不行，得抱着一堆东西匆匆下楼。小区里有树、有楼、还有人，只能先在很小的范围里试一下。觉得差不多了，再找个大的地方。
