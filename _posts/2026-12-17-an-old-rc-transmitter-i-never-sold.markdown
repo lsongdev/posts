@@ -22,11 +22,11 @@ PID、GPS、无线图传，也都是碰到一个问题查一个。一开始就�
 
 翻朋友圈才发现，首飞是 2016 年 4 月 13 日。那天我还兴冲冲地用英文发了一句「My quadcopter first flight」。过了几天，我自己又在下面补了一条：「一入航模深似海，烧钱太快了……」
 
-<img src="{{ '/img/flight/qav250-bench.webp' | relative_url }}" alt="切割垫上的黑色四轴机架，机架里能看见接线" width="1280" height="1280" loading="lazy" decoding="async" style="display: block; width: 100%; max-width: 100%; height: auto; margin-left: auto; margin-right: auto;" />
+<img src="../img/flight/qav250-bench.webp" alt="切割垫上的黑色四轴机架，机架里能看见接线" width="1280" height="1280" loading="lazy" decoding="async" style="display: block; width: 100%; max-width: 100%; height: auto; margin-left: auto; margin-right: auto;" />
 
 *后来装的 QAV250，小了不少。*
 
-<img src="{{ '/img/flight/qav250-moments.webp' | relative_url }}" alt="2016 年 8 月的朋友圈记录，配了四张 QAV250 的组装照片" width="1179" height="870" loading="lazy" decoding="async" style="display: block; width: 100%; max-width: 100%; height: auto; margin-left: auto; margin-right: auto;" />
+<img src="../img/flight/qav250-moments.webp" alt="2016 年 8 月的朋友圈记录，配了四张 QAV250 的组装照片" width="1179" height="870" loading="lazy" decoding="async" style="display: block; width: 100%; max-width: 100%; height: auto; margin-left: auto; margin-right: auto;" />
 
 *2016 年 8 月，我又在朋友圈记了一次装机。*
 
@@ -42,7 +42,7 @@ PID、GPS、无线图传，也都是碰到一个问题查一个。一开始就�
 
 我还翻到一条 5 月的朋友圈，当时写的是「飞行器已经和我 say goodbye 了」，照片里就是下面这架。末尾还补了一句：「现在只剩下遥控器了。」
 
-<img src="{{ '/img/flight/quad-with-camera.webp' | relative_url }}" alt="手里托着一架红黑相间的四轴，机身前面装了运动相机" width="960" height="1280" loading="lazy" decoding="async" style="display: block; width: 100%; max-width: 100%; height: auto; margin-left: auto; margin-right: auto;" />
+<img src="../img/flight/quad-with-camera.webp" alt="手里托着一架红黑相间的四轴，机身前面装了运动相机" width="960" height="1280" loading="lazy" decoding="async" style="display: block; width: 100%; max-width: 100%; height: auto; margin-left: auto; margin-right: auto;" />
 
 *2016 年 5 月那条朋友圈里，飞走之前拍下来的四轴。*
 
@@ -52,7 +52,7 @@ PID、GPS、无线图传，也都是碰到一个问题查一个。一开始就�
 
 倒不是失控。我玩惯了四轴，想下来，底下有块空地就行。固定翼还得往前飞，要留出一段距离才能滑下来。道理我知道，可真轮到自己站在地上，听着它在头顶轰鸣，心还是提到了嗓子眼。现在说起来，我都还记得那种心跳。
 
-<img src="{{ '/img/flight/cessna-182-moments.webp' | relative_url }}" alt="2016 年 9 月的朋友圈记录，三张照片展示白红配色的塞斯纳 182 航模" width="1179" height="535" loading="lazy" decoding="async" style="display: block; width: 100%; max-width: 100%; height: auto; margin-left: auto; margin-right: auto;" />
+<img src="../img/flight/cessna-182-moments.webp" alt="2016 年 9 月的朋友圈记录，三张照片展示白红配色的塞斯纳 182 航模" width="1179" height="535" loading="lazy" decoding="async" style="display: block; width: 100%; max-width: 100%; height: auto; margin-left: auto; margin-right: auto;" />
 
 *2016 年 9 月朋友圈里的塞斯纳 182 航模。*
 

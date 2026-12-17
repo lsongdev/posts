@@ -9,7 +9,8 @@ layout: default
       page.meta %} • {{ page.meta }}{% endif %}</p>
   </header>
   <section class="post-content">
-    {{ content }}
+    {% assign image_src_prefix = '/img/' | relative_url | prepend: 'src="' %}
+    {{ content | replace: 'src="../img/', image_src_prefix }}
   </section>
   <footer class="post-footer">
   </footer>

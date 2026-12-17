@@ -64,7 +64,7 @@ spec: https://github.com/simplepie/simplepie-ng/wiki/Spec:-iTunes-Podcast-RSS
       {% endif %}
       </description>
       <content:encoded>
-        <![CDATA[{{ post.content | expand_urls: site.url | cdata_escape }}]]>
+        <![CDATA[{% assign image_src_prefix = '/img/' | absolute_url | prepend: 'src="' %}{{ post.content | replace: 'src="../img/', image_src_prefix | expand_urls: site.url | cdata_escape }}]]>
       </content:encoded>
       {% if post.categories contains "podcast" %}
       <itunes:subtitle>
